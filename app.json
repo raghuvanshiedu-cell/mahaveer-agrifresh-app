@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Mahaveer Agrifresh",
+    "slug": "mahaveer-agrifresh",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#063D22"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mahaveeragrifresh.app",
+      "buildNumber": "1"
+    },
+    "android": {
+      "package": "com.mahaveeragrifresh.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#E6F7EC"
+      }
+    },
+    "web": { "favicon": "./assets/favicon.png" }
+  }
+}
